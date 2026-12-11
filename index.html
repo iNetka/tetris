@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Super Brick Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="device">
+    <div class="main-layout">
+      
+      <div class="game-column">
+        <div class="screen-frame">
+          <!-- Увеличили высоту холста до 560, чтобы влезли 14 рядов по 40px (560) -->
+          <canvas id="board" width="320" height="560"></canvas>
+        </div>
+        
+        <div class="controls">
+          <div class="d-pad">
+            <button class="d-btn up" disabled></button>
+            <button class="d-btn left" id="btn-left">◀</button>
+            <button class="d-btn right" id="btn-right">▶</button>
+            <button class="d-btn down" id="btn-down">▼</button>
+          </div>
+          
+          <div class="action-btns">
+            <button class="red-btn" id="btn-rotate">START<br>ROTATE</button>
+            <div class="small-btns">
+              <button class="black-btn" id="btn-pause">PAUSE</button>
+              <button class="black-btn" id="btn-onoff">RESET</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
